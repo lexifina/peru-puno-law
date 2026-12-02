@@ -1,0 +1,21 @@
+{
+ "corpus": "pe/puno/acts",
+ "path": "peru/puno/acts",
+ "acts": 167,
+ "future_branch": "futuro",
+ "publisher": "Gobierno Regional de Puno",
+ "name": "Puno",
+ "code": "PE-PUN",
+ "language": "es",
+ "coverage": "167 acts, 167 dated versions from 2009-04-17 to 2026-10-19; each act as enacted, later changes not applied",
+ "history": "as-enacted",
+ "history_from": "2009-04-17",
+ "record_to": "2026-10-31",
+ "checked_on": "2026-10-31",
+ "record_note": "Publisher: Gobierno Regional de Puno.",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/art-0*([0-9]+)\\.md",
+  "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
+ }
+}
